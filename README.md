@@ -1,5 +1,7 @@
 # Codebase Tavern
 
+> Rakshit Panwar ([@sa8an666](https://github.com/sa8an666)) and Krish Pandit ([@m1ssmee](https://github.com/m1ssmee)) worked on this project together. This is Rakshit's copy; the original repository is [m1ssmee/codebase-tavern](https://github.com/m1ssmee/codebase-tavern). Rakshit was added as co-author to the shared commits afterwards, so commit hashes differ from the original.
+
 Paste a GitHub link and every module of the repo becomes a character: it explains its own code, cites the exact lines, and argues with the others about who caused your bug.
 
 **Live:** https://codebase-tavern.vercel.app
